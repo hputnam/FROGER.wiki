@@ -1,6 +1,6 @@
 Here are data corresponding to different types of library preparation on the same sample
 
-![samples](../images/RRBS_QIA.png)
+![samples](https://github.com/sr320/sr320.github.io/blob/master/images/RRBS_QIA.png?raw=true)
 
 =======
 
