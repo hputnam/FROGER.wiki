@@ -26,3 +26,6 @@ Here are data corresponding to different types of library preparation on the sam
 8_30_S30_L001_R1_001.fastq.gz 32M
 9_31_S31_L001_R1_001.fastq.gz 30M
 ```
+
+
+zip file containing all 40 files (1GB): `http://gannet.fish.washington.edu/seashell/snaps/Archive.zip`
