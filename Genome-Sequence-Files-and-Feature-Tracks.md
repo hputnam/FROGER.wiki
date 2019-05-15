@@ -50,3 +50,7 @@
 
   - [Details](http://onsnetwork.org/kubu4/2018/08/28/transposable-element-mapping-crassostrea-virginica-genome-cvirginica_v300-using-repeatmasker-4-07/)
 
+* [Cvirginica_gonad_mbd_1x.bedGraph](http://owl.fish.washington.edu/halfshell/genomic-databank/Cvirginica_gonad_mbd_1x.bedGraph) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Cvirginica_gonad_mbd_1x.bedGraph`    
+
+  - MD5 = ee84a087307eee8d0af0837077a4459     
+
