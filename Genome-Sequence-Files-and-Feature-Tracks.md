@@ -54,3 +54,4 @@
 
   - MD5 = ee84a087307eee8d0af0837077a4459     
 
+  - [Details](http://gannet.fish.washington.edu/Atumefaciens/20190312_cvir_gonad_bismark/total_reads_bismark/)
