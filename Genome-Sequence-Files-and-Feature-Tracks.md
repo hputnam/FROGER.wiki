@@ -52,7 +52,7 @@
 
 * [C_virginica-3.0_Gnomon_lncRNA_yrv.gff3](https://github.com/hputnam/FROGER/blob/master/analyses/2019-05-21-lncRNA/C_virginica-3.0_Gnomon_lncRNA_yrv.gff3)
 
-  - [Details](https://github.com/hputnam/FROGER/blob/master/analyses/2019-05-21-lncRNA/2019-05-21-lncRNA-Description.Rmd)      
+  - [Details](https://github.com/hputnam/FROGER/blob/master/analyses/2019-05-21-lncRNA/2019-05-21-lncRNA-Description.md)      
 
 * [Cvirginica_gonad_mbd_1x.bedGraph](http://owl.fish.washington.edu/halfshell/genomic-databank/Cvirginica_gonad_mbd_1x.bedGraph) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Cvirginica_gonad_mbd_1x.bedGraph`    
 
