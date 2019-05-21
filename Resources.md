@@ -1,5 +1,6 @@
 ## NCBI Genome
 [EO Genome](https://www.ncbi.nlm.nih.gov/genome/?term=crassostrea+virginica)
+[Genome Files](ftp://ftp.ncbi.nih.gov/genomes/Crassostrea_virginica/)
 
 ### DNA methylation
 [CpGoe Population Data](https://github.com/hputnam/EastOyEpi)  
