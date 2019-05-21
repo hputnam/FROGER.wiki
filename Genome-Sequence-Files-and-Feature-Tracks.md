@@ -50,6 +50,12 @@
 
   - [Details](http://onsnetwork.org/kubu4/2018/08/28/transposable-element-mapping-crassostrea-virginica-genome-cvirginica_v300-using-repeatmasker-4-07/)
 
+* [C_virginica-3.0_Gnomon_lncRNA_yrv.gff3](http://gannet.fish.washington.edu/spartina/2018-10-10-project-virginica-oa-Large-Files/2019-05-13-Yaamini-Virginica-Repository/analyses/2019-05-13-Generating-Genome-Feature-Tracks/C_virginica-3.0_Gnomon_lncRNA_yrv.gff3)
+
+  - MD5 =12fd8b72b1e53db1b090fbee6249b3f0c0c4164c   
+
+  - [Details](https://github.com/fish546-2018/yaamini-virginica/blob/master/notebooks/2019-05-13-Generating-Genome-Feature-Tracks.ipynb)      
+
 * [Cvirginica_gonad_mbd_1x.bedGraph](http://owl.fish.washington.edu/halfshell/genomic-databank/Cvirginica_gonad_mbd_1x.bedGraph) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Cvirginica_gonad_mbd_1x.bedGraph`    
 
   - MD5 = ee84a087307eee8d0af0837077a4459     
