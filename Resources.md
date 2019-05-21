@@ -2,6 +2,6 @@
 [EO Genome](https://www.ncbi.nlm.nih.gov/genome/?term=crassostrea+virginica)
 
 ### DNA methylation
-[CpGoe Population Data](https://github.com/hputnam/EastOyEpi)
-[Methods Data](https://github.com/hputnam/FROGER/wiki/BS-Library-Prep-Data)
-[Oil Exposure Data](https://github.com/hputnam/FROGER/wiki/Oil-Exposure-Data)
+[CpGoe Population Data](https://github.com/hputnam/EastOyEpi)  
+[Methods Data](https://github.com/hputnam/FROGER/wiki/BS-Library-Prep-Data)  
+[Oil Exposure Data](https://github.com/hputnam/FROGER/wiki/Oil-Exposure-Data)  
